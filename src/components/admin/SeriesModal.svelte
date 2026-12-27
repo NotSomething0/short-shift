@@ -1,6 +1,5 @@
 <script lang="ts">
-  import type { SeriesWithNextEvent } from "../../database/series";
-  import SeriesEventList from "./SeriesEventList.svelte";
+  import type { Series, SeriesInsert } from "../../database/series";
 
   let dialog: HTMLDialogElement;
   let mouseDownTarget: EventTarget | null = null;
@@ -12,18 +11,14 @@
     categories,
     statuses,
   }: {
-    series:
-      | { mode: "add"; data: null }
-      | { mode: "edit"; data: SeriesWithNextEvent }
-      | null;
+    series: { mode: "add"; data: null } | { mode: "edit"; data: Series } | null;
     categories: any;
     statuses: any;
     closeModal: VoidFunction;
-    onCommit: (series: SeriesWithNextEvent) => void;
+    onCommit: (series: Series) => void;
   } = $props();
 
-  let draft = $state<SeriesWithNextEvent>({
-    id: "",
+  let draft = $state<SeriesInsert>({
     name: "",
     description: "",
     status: null,
@@ -146,7 +141,4 @@
       >
     </div>
   </form>
-
-  <!-- Events Section (Replaced table with EventSelectionCard) -->
-  <!-- <SeriesEventList series={seriesData} /> -->
 </dialog>
