@@ -9,7 +9,7 @@
 <main class="flex flex-1">
   <aside class="bg-[#111111] border border-white/10 w-64">
     <h1 class="text-white uppercase m-4 text-center">Admin Controls</h1>
-    <nav class="flex flex-col items-center">
+    <nav class="flex flex-col gap-1 px-3">
       <button
         onclick={() => (currentView = "users")}
         class="flex items-center px-3 py-2.5 mb-1 rounded-md cursor-pointer
