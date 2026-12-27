@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Series, SeriesInsert } from "../../database/series";
+  import type { Series, SeriesInsert } from "../../../../../database/series";
 
   let dialog: HTMLDialogElement;
   let mouseDownTarget: EventTarget | null = null;
