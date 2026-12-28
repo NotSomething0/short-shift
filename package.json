@@ -27,7 +27,7 @@
     "@internationalized/date": "^3.12.4",
     "@lucide/svelte": "^1.96.0",
     "@types/web-push": "^3.6.4",
-    "bits-ui": "^2.24.3",
+    "bits-ui": "^2.24.4",
     "clsx": "^2.1.1",
     "embla-carousel-svelte": "^8.6.0",
     "prettier": "^3.10.3",
